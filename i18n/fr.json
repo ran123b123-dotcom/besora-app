@@ -1,0 +1,1084 @@
+{
+ "title": "BESORA · un message par jour",
+ "navLabel": "Navigation principale",
+ "html": {
+  "#sheet-t": "Partager",
+  "#share-fmt legend": "Taille de l'image",
+  "#share-fmt .opt:nth-of-type(1) .face": "Story",
+  "#share-fmt .opt:nth-of-type(2) .face": "Publication",
+  "#share-sys": "Partager en story",
+  "#share-save": "Partager l'image",
+  "#share-wa": "Envoyer le texte sur WhatsApp",
+  "#share-copy": "Copier le texte",
+  "#share-close": "Fermer"
+ },
+ "signs": [
+  {
+   "n": "Bélier",
+   "dates": "21 mars – 19 avr.",
+   "s": "ton courage"
+  },
+  {
+   "n": "Taureau",
+   "dates": "20 avr. – 20 mai",
+   "s": "ta stabilité"
+  },
+  {
+   "n": "Gémeaux",
+   "dates": "21 mai – 20 juin",
+   "s": "ta curiosité"
+  },
+  {
+   "n": "Cancer",
+   "dates": "21 juin – 22 juil.",
+   "s": "ton cœur sensible"
+  },
+  {
+   "n": "Lion",
+   "dates": "23 juil. – 22 août",
+   "s": "ta lumière"
+  },
+  {
+   "n": "Vierge",
+   "dates": "23 août – 22 sept.",
+   "s": "ton regard précis"
+  },
+  {
+   "n": "Balance",
+   "dates": "23 sept. – 22 oct.",
+   "s": "ton sens de la justice"
+  },
+  {
+   "n": "Scorpion",
+   "dates": "23 oct. – 21 nov.",
+   "s": "ta profondeur"
+  },
+  {
+   "n": "Sagittaire",
+   "dates": "22 nov. – 21 déc.",
+   "s": "ton rêve"
+  },
+  {
+   "n": "Capricorne",
+   "dates": "22 déc. – 19 janv.",
+   "s": "ta persévérance"
+  },
+  {
+   "n": "Verseau",
+   "dates": "20 janv. – 18 févr.",
+   "s": "ton esprit original"
+  },
+  {
+   "n": "Poissons",
+   "dates": "19 févr. – 20 mars",
+   "s": "ton imagination"
+  }
+ ],
+ "elements": [
+  "Feu",
+  "Terre",
+  "Air",
+  "Eau"
+ ],
+ "daily": [
+  "Aujourd'hui, une seule chose suffit. Une bonne chose.",
+  "Pas besoin de tout comprendre aujourd'hui. Juste le prochain pas.",
+  "{s} est déjà là. Tu peux compter dessus.",
+  "Un message à quelqu'un qui compte pour toi. C'est toute la journée.",
+  "Tu as le droit de ralentir. Le monde peut attendre cinq minutes.",
+  "Ce qui n'a pas marché hier ne décide pas d'aujourd'hui.",
+  "Un verre d'eau, une respiration, puis la décision.",
+  "Aujourd'hui, ça vaut la peine de dire à voix haute ce qui est plus facile à taire.",
+  "Moins d'écran, plus de ciel. Même une minute.",
+  "Personne n'a besoin d'approuver {s}.",
+  "Un petit truc repoussé toute la semaine ? Aujourd'hui, il sort de la liste.",
+  "Tu peux dire non et rester quelqu'un de bien.",
+  "Pas de comparaison aujourd'hui. Juste continuer.",
+  "Une bonne question vaut plus qu'une réponse rapide.",
+  "Tu mérites un moment rien qu'à toi.",
+  "Mal commencer vaut mieux que ne pas commencer.",
+  "Une conversation avec quelqu'un qui te fait rire. Voilà le plan.",
+  "Même un jour calme, tu as {s}.",
+  "Tout n'est pas urgent. La plupart des choses font juste du bruit.",
+  "Un merci, à voix haute. Ça change l'ambiance.",
+  "Aujourd'hui, choisis la voie facile. Ça demande du courage aussi."
+ ],
+ "moods": {
+  "happy": "Joyeux",
+  "sad": "Triste",
+  "worried": "Inquiet",
+  "random": "Au hasard"
+ },
+ "moodLines": {
+  "happy": [
+   "Une bonne journée n'a pas besoin d'explication. Profites-en.",
+   "Cette joie est à toi. Elle mérite d'être partagée avec quelqu'un.",
+   "Garde ce moment en mémoire. Il aidera un autre jour."
+  ],
+  "sad": [
+   "Pas besoin d'aller mieux tout de suite. Traverser la journée, c'est assez.",
+   "Une journée lourde reste juste une journée.",
+   "Un bon moment aujourd'hui suffira. Même un petit."
+  ],
+  "worried": [
+   "L'inquiétude parle fort. Elle n'a pas toujours raison.",
+   "Un petit pas. Le reste peut attendre demain.",
+   "Qu'est-ce qui dépend de toi aujourd'hui ? Juste ça."
+  ]
+ },
+ "areas": [
+  {
+   "t": "Relations",
+   "l": [
+    "Un mot sincère vaut mieux que dix allusions.",
+    "Écouter jusqu'au bout. Sans préparer sa réponse.",
+    "Un petit message au milieu de la journée, ça compte beaucoup.",
+    "Ne devine pas ce que pense l'autre. Demande.",
+    "Une soirée seul avec soi, c'est aussi une relation.",
+    "Un compliment, mais précis.",
+    "Ce qui te dérange, dis-le aujourd'hui. Avec douceur.",
+    "Dix minutes ensemble, sans téléphone."
+   ]
+  },
+  {
+   "t": "Travail et études",
+   "l": [
+    "La tâche difficile d'abord. Après, tout est facile.",
+    "Tous les messages n'ont pas besoin de réponse aujourd'hui.",
+    "Demander de l'aide, c'est professionnel.",
+    "Une chose terminée vaut mieux que cinq commencées.",
+    "Une vraie pause, sans écran.",
+    "Dis ce qui est déjà fait, pas seulement ce qui reste.",
+    "Une idée pas encore aboutie mérite d'être partagée.",
+    "Termine la journée à l'heure que tu as fixée."
+   ]
+  },
+  {
+   "t": "Corps",
+   "l": [
+    "Une petite marche pour se dégourdir.",
+    "De l'eau avant le café.",
+    "Se coucher une demi-heure plus tôt.",
+    "Cinq respirations lentes avant de passer à la suite.",
+    "Un vrai repas, assis.",
+    "Une minute de soleil sur le visage.",
+    "Une chanson qui donne de l'élan.",
+    "Pas de scroll au lit."
+   ]
+  }
+ ],
+ "extra": {
+  "calm": [
+   "Trois respirations avant de répondre.",
+   "Pas besoin de réagir tout de suite.",
+   "Cinq minutes sans téléphone.",
+   "Ce qui ne dépend pas de toi n'est pas pour aujourd'hui.",
+   "Tu as le droit d'annuler un plan.",
+   "Remarque une belle chose sur le chemin.",
+   "Le calme n'est pas du temps perdu.",
+   "Finis la journée avec une chose qui était bien."
+  ],
+  "drive": [
+   "Commence par deux minutes. Juste deux.",
+   "Un premier jet n'a pas besoin d'être bon.",
+   "Ce que tu as fait hier compte déjà.",
+   "Un petit pas aujourd'hui vaut mieux qu'un plan pour demain.",
+   "N'attends pas d'en avoir envie. Commence, et l'envie arrive.",
+   "Coche une chose avant midi.",
+   "Avancer lentement, c'est quand même avancer.",
+   "Rappelle-toi pourquoi tout a commencé."
+  ],
+  "money": [
+   "Avant un achat imprévu, attends un jour.",
+   "Vérifie un prélèvement qui revient chaque mois.",
+   "Parler d'argent sans s'excuser.",
+   "Un petit achat qui rend heureux n'est pas du gaspillage.",
+   "Savoir combien entre et combien sort. Juste le savoir.",
+   "Ne pas comparer les portefeuilles.",
+   "Annoncer un prix sans le baisser d'avance.",
+   "Une petite somme mise de côté régulièrement vaut mieux qu'un grand plan."
+  ]
+ },
+ "topics": {
+  "love": "Relations",
+  "work": "Travail et études",
+  "body": "Corps",
+  "calm": "Calme",
+  "drive": "Motivation",
+  "money": "Argent"
+ },
+ "quick": [
+  "Que dit le ciel aujourd'hui ?",
+  "Relations",
+  "Travail",
+  "Je suis stressé"
+ ],
+ "tabs": {
+  "home": "Accueil",
+  "horoscope": "Horoscope",
+  "chat": "Astrologue",
+  "me": "Mon signe"
+ },
+ "phases": [
+  "Nouvelle lune",
+  "Premier croissant",
+  "Premier quartier",
+  "Gibbeuse croissante",
+  "Pleine lune",
+  "Gibbeuse décroissante",
+  "Dernier quartier",
+  "Dernier croissant"
+ ],
+ "crisis": "Ce que tu as écrit compte. Tu mérites de parler à une personne maintenant, pas à une appli.\nEn Israël, ERAN répond à toute heure au 1201, et sur WhatsApp au 052-8451201 (de 8 h à minuit). En danger immédiat, appelle le 101.\nEn France, le 3114 répond 24 h/24. Ailleurs, appelle le numéro d'urgence local, ou trouve une ligne d'écoute sur findahelpline.com.",
+ "planets": {
+  "mercury": "Mercure",
+  "venus": "Vénus",
+  "mars": "Mars",
+  "jupiter": "Jupiter",
+  "saturn": "Saturne"
+ },
+ "moonAir": [
+  [
+   "La Lune est en {m}, un signe de feu. Dans la tradition astrologique, c'est un jour pour avancer, avec un peu de patience.",
+   "La Lune en {m}, élément feu. Un jour plus propice aux petits débuts qu'aux conclusions."
+  ],
+  [
+   "La Lune est en {m}, un signe de terre. Dans la tradition astrologique, c'est un jour pour le concret : ranger, clore, terminer.",
+   "La Lune en {m}, élément terre. Un rythme lent et régulier convient mieux aujourd'hui que les grands sauts."
+  ],
+  [
+   "La Lune est en {m}, un signe d'air. Dans la tradition astrologique, c'est un jour de mots, et un bon moment pour les conversations.",
+   "La Lune en {m}, élément air. Les pensées vont vite un jour comme celui-ci, alors ça vaut la peine de les noter."
+  ],
+  [
+   "La Lune est en {m}, un signe d'eau. Dans la tradition astrologique, c'est un jour où les émotions sont à fleur de peau.",
+   "La Lune en {m}, élément eau. Un jour pour ressentir d'abord et comprendre ensuite."
+  ]
+ ],
+ "phaseLine": [
+  "Nouvelle lune : un bon moment pour commencer quelque chose en douceur.",
+  "La Lune croît, éclairée à {lit} % : ce qui a commencé prend de la force.",
+  "La Lune croît, éclairée à {lit} % : ce qui a commencé prend de la force.",
+  "La Lune croît, éclairée à {lit} % : ce qui a commencé prend de la force.",
+  "Pleine lune : tout se ressent un peu plus fort.",
+  "La Lune décroît, éclairée à {lit} % : un moment pour lâcher prise et terminer.",
+  "La Lune décroît, éclairée à {lit} % : un moment pour lâcher prise et terminer.",
+  "La Lune décroît, éclairée à {lit} % : un moment pour lâcher prise et terminer."
+ ],
+ "offer": "Une petite idée pour aujourd'hui ?",
+ "soft": "\nEt si c'est trop lourd : en Israël, ERAN répond à toute heure au 1201. En France : 3114. Ailleurs : findahelpline.com.",
+ "resp": {
+  "anxious": [
+   "Un stress comme ça, on le sent dans le corps avant que la tête suive. {n}Qu'est-ce qui pèse le plus en ce moment ?",
+   "C'est logique. La peur montre que ça compte pour toi, pas que tu es faible. Quelle est la chose qui t'inquiète le plus maintenant ?",
+   "Pas agréable du tout. Pas besoin de tout régler d'un coup. Comment ça a commencé aujourd'hui ?",
+   "D'abord une respiration, avant tout le reste. Maintenant : ce stress vient de quelque chose qui s'est passé, ou de quelque chose qui n'est pas encore arrivé ?"
+  ],
+  "sad": [
+   "Je t'entends. Il y a des jours comme ça, et pas besoin de les traverser seul. Qu'est-ce qui pèse le plus en ce moment ?\nEt si c'est trop lourd : en Israël, ERAN répond à toute heure au 1201. En France : 3114. Ailleurs : findahelpline.com.",
+   "Ça a l'air lourd. Pas besoin de faire bonne figure pour moi. Raconte-moi, si tu veux : qu'est-ce qui s'est passé ?\nEt si c'est trop lourd : en Israël, ERAN répond à toute heure au 1201. En France : 3114. Ailleurs : findahelpline.com.",
+   "{n}Je suis content que tu l'aies écrit ici au lieu de le garder pour toi. C'est d'aujourd'hui, ou ça dure depuis quelques jours ?\nEt si c'est trop lourd : en Israël, ERAN répond à toute heure au 1201. En France : 3114. Ailleurs : findahelpline.com."
+  ],
+  "angry": [
+   "Tu as le droit d'être en colère. La colère protège souvent quelque chose qui compte pour toi. Qu'est-ce qu'elle protège cette fois ?",
+   "Ça a l'air vraiment agaçant. Qu'est-ce qui s'est passé ?",
+   "Pfff. Avant de répondre à qui que ce soit : à quel moment c'est monté ?"
+  ],
+  "love": [
+   "En amour, un mot sincère fait plus que dix allusions. Qu'est-ce que tu aimerais dire qui n'a pas encore été dit ?",
+   "Le cœur, c'est compliqué. {n}Il s'agit de quelqu'un qui est déjà dans ta vie, ou de quelqu'un qui n'y est pas encore ?",
+   "Tu as {s}, et ça joue en ta faveur ici aussi. Qu'est-ce qui se passe exactement ?"
+  ],
+  "money": [
+   "Avec l'argent, on ne décide pas tout en un jour. Vérifie une chose, règle-la, et laisse le reste attendre. Ce n'est pas un conseil financier, juste une façon de respirer. Qu'est-ce qui stresse le plus ?",
+   "L'argent sait empêcher de dormir. Pas de conseil financier, juste une question : quelle est la chose que tu pourrais regarder cette semaine ?",
+   "Pas de conseil financier ici, mais on peut mettre de l'ordre dans tes pensées. C'est une dépense qui t'inquiète, ou un revenu qui ne suffit pas ?"
+  ],
+  "work": [
+   "{n}Tu as {s} là-bas aussi. De quoi s'agit-il ?",
+   "Le travail et les études peuvent prendre toute la place dans la tête. Qu'est-ce qui pèse le plus de ce côté-là ?",
+   "La tâche difficile a toujours l'air plus grosse de loin. Quelle est sa première étape, la plus petite possible ?"
+  ],
+  "body": [
+   "On dirait que ton corps demande de la douceur, pas de l'effort. De l'eau, une grande respiration et un peu de repos. Si quelque chose fait mal ou dure, un médecin en sait plus qu'une appli. Qu'est-ce qui fatigue le plus aujourd'hui ?",
+   "Le corps parle avant qu'on l'écoute. Comment était la nuit ? Et si quelque chose fait mal ou dure, ça vaut la peine de consulter un médecin.",
+   "La fatigue n'est pas de la paresse. Qu'est-ce qui aiderait maintenant : te reposer, manger quelque chose, ou sortir un moment ? Et si ça dure, un médecin en sait plus que moi."
+  ],
+  "decide": [
+   "Hésiter, ça veut dire que ça compte pour toi. Quel est le plus petit pas qui te semble juste, même s'il n'est pas parfait ?",
+   "Ne choisis pas par peur. Si personne ne jugeait, tu choisirais quoi ?",
+   "Parfois, on sait déjà et on cherche juste un oui. {n}Que dit ton intuition ?"
+  ],
+  "happy": [
+   "Ça fait plaisir à entendre. {n}C'était quoi, le meilleur moment ?",
+   "Oui ! Ça vaut la peine de s'arrêter un instant là-dessus au lieu de filer. Avec qui tu l'as partagé ?",
+   "C'est vraiment beau. Des journées comme ça méritent qu'on s'en souvienne. Qu'est-ce qui l'a rendue possible ?"
+  ],
+  "bored": [
+   "L'ennui, c'est parfois le signe que la tête se repose enfin. Qu'est-ce qui serait agréable à faire si rien n'était obligatoire ?",
+   "Ça arrive. Qu'est-ce qui te tente le plus : un petit truc repoussé toute la semaine, ou quelque chose juste pour le plaisir ?",
+   "Tu peux en profiter : un message à quelqu'un à qui tu n'as pas parlé depuis longtemps. Qui ?"
+  ],
+  "future": [
+   "Pas de prophéties ici. Il y a une phrase par jour. Celle d'aujourd'hui :\n{line}",
+   "Personne ne voit l'avenir, pas même le ciel. Ce qu'il y a, c'est aujourd'hui :\n{line}",
+   "On ne prédit rien ici. Mais la phrase du jour, c'est :\n{line}\nQu'est-ce qu'elle t'inspire ?"
+  ],
+  "tomorrow": [
+   "Le message de demain pour {sign} :\n{tomorrow}\nIl t'attendra demain sur l'écran d'accueil.",
+   "Un petit aperçu de demain, {sign} :\n{tomorrow}\nDemain, il sera aussi sur l'écran d'accueil.",
+   "Demain, pour {sign} :\n{tomorrow}\nEt d'ici là, il y a aujourd'hui."
+  ],
+  "sky": [
+   "{sky}\nVoilà ce qui se passe vraiment là-haut. Ce que tu en fais, c'est à toi de voir.",
+   "{sky}\nCe sont de vraies positions, calculées pour ce moment. Leur sens est une inspiration, pas un fait.",
+   "{sky}\nVoilà à quoi ressemble le ciel en ce moment. Qu'est-ce que ça t'évoque aujourd'hui ?"
+  ],
+  "self": [
+   "Pas une personne. Il n'y a personne derrière l'écran ; ce sont les réponses de l'appli. Mais tu peux écrire ici tout ce que tu traverses.",
+   "Bonne question. Je fais partie de l'appli, je ne suis ni une personne ni un vrai astrologue. Tu peux quand même vider ton sac ici. Qu'est-ce qui se passe ?",
+   "Je suis le chat de BESORA. Pas une personne et pas un avis professionnel, juste un endroit pour faire une pause. De quoi tu aimerais parler ?"
+  ],
+  "thanks": [
+   "Avec plaisir{c}. Merci d'être passé.",
+   "Quand tu veux. Je suis là demain aussi.",
+   "De rien. Bonne journée{c}."
+  ],
+  "greet": [
+   "Salut{c}. Comment se passe la journée jusqu'ici ?",
+   "Coucou. Comment tu vas vraiment, pas la réponse automatique ?",
+   "Salut. De quoi tu aimerais parler : relations, travail, ou quelque chose qui te tient à cœur ?"
+  ],
+  "bye": [
+   "Bonne nuit{c}. Une nouvelle phrase t'attend ici demain.",
+   "Salut. Bonne fin de journée, tout en calme.",
+   "À plus{c}. Le message de demain t'attend déjà."
+  ],
+  "laugh": [
+   "Haha, c'est bien d'avoir de quoi rire. Qu'est-ce qui était drôle ?",
+   "Le rire, c'est la moitié de la journée. Qu'est-ce qui s'est passé ?",
+   "Je veux savoir aussi. Qu'est-ce qui est drôle ?"
+  ],
+  "insult": [
+   "Tu as le droit d'être en colère contre moi. Je ne suis qu'un petit chat dans une appli, et j'ai mes limites. Qu'est-ce qui agace vraiment aujourd'hui ?",
+   "J'ai peut-être raté quelque chose. On réessaie, avec d'autres mots ?",
+   "C'est juste. Qu'est-ce qui t'aiderait maintenant ?"
+  ],
+  "yes": [
+   "Super. Alors, qu'est-ce qui est le plus présent pour toi aujourd'hui ?",
+   "D'accord. On commence par où ?",
+   "Cool. Je suis là, on continue."
+  ],
+  "no": [
+   "Aucun souci, pas de pression. Tu peux aussi juste être là un moment.",
+   "Compris. Si quelque chose change, je suis là.",
+   "Pas de problème. Parfois, ne pas parler, c'est bien aussi."
+  ],
+  "dunno": [
+   "Ne pas savoir, c'est aussi une réponse. Qu'est-ce qui te semble clair maintenant, même un petit truc ?",
+   "C'est normal de ne pas savoir. Et si tu devais deviner, ce serait quoi ?",
+   "Pas besoin de savoir maintenant. Quel est le sentiment le plus fort en ce moment ?"
+  ],
+  "unknown": [
+   "Je suis avec toi. Tu peux m'en dire un peu plus ?",
+   "Je n'ai pas tout saisi, et je veux comprendre. Qu'est-ce qui compte le plus pour toi là-dedans ?",
+   "On dirait qu'il y a quelque chose. Comment tu le vis : lourd, confus, ou juste fatigant ?",
+   "{n}Je suis content que tu l'aies écrit. Qu'est-ce qui aiderait maintenant : vider ton sac, ou réfléchir ensemble à quoi faire ?"
+  ],
+  "unknownq": [
+   "Je n'ai pas de réponse intelligente à ça ; je ne suis qu'un petit chat dans une appli. Mais je suis curieux de savoir pourquoi ça vient aujourd'hui.",
+   "Bonne question, et je n'ai pas de vraie réponse. Qu'est-ce qui l'a fait venir maintenant ?",
+   "Je n'ai aucun moyen de le savoir. Mais on peut y réfléchir ensemble : quelle réponse aimerais-tu entendre ?"
+  ]
+ },
+ "follow": {
+  "anxious": [
+   "Et qu'est-ce qui pourrait vraiment arriver de pire ? Et qu'est-ce qui est le plus probable ?",
+   "Où est-ce que tu le sens dans ton corps quand ça monte ?"
+  ],
+  "sad": [
+   "Et qui sait que c'est comme ça pour toi en ce moment ?",
+   "Qu'est-ce qui rendrait cette soirée un peu plus facile ?"
+  ],
+  "angry": [
+   "Et qu'est-ce que tu voudrais qu'il se passe maintenant, si ça ne dépendait que de toi ?",
+   "C'est de la colère contre quelqu'un d'autre, ou un peu contre toi aussi ?"
+  ],
+  "love": [
+   "Et que veut ton cœur, avant que ta tête s'en mêle ?",
+   "L'autre personne sait ce que tu traverses ?"
+  ],
+  "money": [
+   "C'est urgent pour cette semaine, ou une inquiétude à long terme ?",
+   "Qui pourrait t'aider à y voir clair ?"
+  ],
+  "work": [
+   "Et quelle partie dépend de toi ?",
+   "Pour quand est-ce que ça doit être fait ?"
+  ],
+  "body": [
+   "Depuis combien de temps c'est comme ça ?",
+   "Et que demanderait ton corps maintenant, si quelqu'un lui posait la question ?"
+  ],
+  "decide": [
+   "Qu'est-ce qui fait peur dans chacune des options ?",
+   "Et à quoi ressemblera ce choix dans un an, avec du recul ?"
+  ]
+ },
+ "followAny": [
+  "On dirait que ça traîne là depuis un moment. Quand est-ce que ça a commencé ?",
+  "Je suis avec toi. Et qu'est-ce qui est le plus dur ?",
+  "Ça se comprend. Et si un bon ami te disait ça, qu'est-ce qu'il entendrait de ta part ?",
+  "Merci pour ta sincérité. Qu'est-ce qui changerait la donne, même un peu ?",
+  "D'accord. Et qu'est-ce que tu as déjà essayé ?"
+ ],
+ "offers": [
+  "On en a un peu parlé. Une petite idée pour aujourd'hui ?",
+  "J'ai un petit truc qui pourrait aider. Une petite idée pour aujourd'hui ?"
+ ],
+ "decline": [
+  "Aucun souci. Alors on reste juste avec ça un moment. Je suis là.",
+  "Compris. Pas besoin d'idées. Tu peux juste continuer à écrire.",
+  "Pas de problème. Parfois, c'est assez que quelqu'un ait entendu."
+ ],
+ "care": [
+  "Je suis toujours là. Le plus important maintenant, c'est de ne pas rester seul avec ça. Il y a quelqu'un de proche à qui tu peux écrire ou que tu peux appeler maintenant ?\nEn Israël, ERAN répond à toute heure au 1201. En France : 3114. Ailleurs : findahelpline.com.",
+  "Pas besoin de rien expliquer. En Israël, ERAN répond à toute heure au 1201, et on t'écoute d'abord. En France, le 3114 répond 24 h/24. Ailleurs : findahelpline.com. Et tu peux rester ici en attendant.",
+  "Ce que tu traverses compte, et ça mérite plus que ce qu'un chat d'appli peut donner. En Israël : 1201, à toute heure ; en danger immédiat : 101. En France : 3114. Ailleurs : le numéro d'urgence local. Vers qui c'est le plus facile pour toi de te tourner ?"
+ ],
+ "careBye": [
+  "Je suis content que tu l'aies écrit ici. Le numéro reste : en Israël 1201, à toute heure ; en France 3114 ; ailleurs findahelpline.com. J'espère que ça va s'alléger.",
+  "Je suis là plus tard aussi. Et en Israël, le 1201 répond à toute heure, même au milieu de la nuit. En France, le 3114 aussi.",
+  "Le plus important ce soir : ne pas rester seul avec ça. En Israël 1201, à toute heure ; en France 3114 ; ailleurs findahelpline.com."
+ ],
+ "breath": [
+  {
+   "label": "Inspire",
+   "sub": "par le nez"
+  },
+  {
+   "label": "Encore une petite inspiration",
+   "sub": "jusqu'au bout"
+  },
+  {
+   "label": "Une longue expiration",
+   "sub": "lentement, par la bouche"
+  }
+ ],
+ "ground": [
+  "5 choses que tu vois",
+  "4 choses que tu peux toucher",
+  "3 sons que tu entends",
+  "2 odeurs",
+  "1 goût"
+ ],
+ "feels": {
+  "stress": "Stress",
+  "fear": "Peur",
+  "load": "Surcharge",
+  "sad": "Tristesse",
+  "angry": "Colère",
+  "unsure": "Je ne sais pas"
+ },
+ "quietAfter": {
+  "easier": "Ça fait du bien à entendre. Tu peux revenir ici quand tu veux.",
+  "same": "C'est normal aussi. Parfois, il faut quelques minutes de plus. Tu peux essayer une autre minute de respiration.",
+  "harder": "Merci de le dire. Tu mérites de parler à une personne maintenant.\nEn Israël, ERAN répond à toute heure au 1201. En danger immédiat, appelle le 101.\nEn France : 3114, 24 h/24. Ailleurs : le numéro d'urgence local, ou findahelpline.com."
+ },
+ "tx": {
+  "greet": [
+   "Bonne nuit",
+   "Bonjour",
+   "Bon après-midi",
+   "Bonsoir"
+  ],
+  "sky": "Le Soleil est en {sun}, la Lune en {moon}. {phase}, éclairée à {lit} %.",
+  "planet": "{p} en {s}",
+  "retro": " (rétrograde)",
+  "same": "C'est ton élément, alors c'est plus facile de te sentir chez toi aujourd'hui.",
+  "good": "Ton élément ({el}) s'accorde bien avec une journée comme celle-ci.",
+  "other": "Ce n'est pas ton élément naturel, alors tu peux avancer à ton rythme aujourd'hui.",
+  "love": "En amour : ",
+  "venus": " Vénus est rétrograde, et dans la tradition astrologique, c'est un moment pour reconsidérer les anciennes relations.",
+  "work": "Au travail et dans les études : ",
+  "mercury": " Mercure est rétrograde, et dans la tradition astrologique, c'est un moment pour relire deux fois avant d'envoyer.",
+  "small": "Et une petite chose pour aujourd'hui : ",
+  "tip": "Alors voilà : {tip} C'est tout. Rien de plus n'est nécessaire aujourd'hui.",
+  "unsure": "« Je ne sais pas », c'est aussi une réponse.",
+  "named": "{f}. Maintenant, ça a un nom.",
+  "week": "Ma semaine : ",
+  "streak": " jours d'affilée",
+  "tag": "Un message de l'univers",
+  "rBye": "On ne va pas t'inonder. Les rappels s'arrêtent ici, et ton message attendra le moment qui te convient.",
+  "rMoon": "La Lune est en {moon} aujourd'hui. Ton message est déjà là ✦",
+  "rTease": "Une phrase et trois petites idées pour aujourd'hui. Elles t'attendent.",
+  "replyIn": ""
+ },
+ "pre": [
+  "l",
+  "d",
+  "j",
+  "m",
+  "t",
+  "s",
+  "n",
+  "c",
+  "qu"
+ ],
+ "kw": {
+  "self": [
+   "qui es tu",
+   "qui êtes vous",
+   "tes qui",
+   "tes quoi",
+   "es tu réel",
+   "es tu vrai",
+   "tes un bot",
+   "es tu un bot",
+   "es tu humain",
+   "une vraie personne",
+   "cest réel",
+   "=bot",
+   "=robot",
+   "=ia",
+   "intelligence artificielle"
+  ],
+  "laugh": "^(ha(ha)+h?|mdr+|ptdr+|lol+|hihi+|haha|xd+)$",
+  "bye": [
+   "bonne nuit",
+   "=bye",
+   "au revoir",
+   "à plus",
+   "a plus",
+   "=ciao",
+   "je vais dormir",
+   "je vais me coucher",
+   "=bisous",
+   "à la prochaine"
+  ],
+  "thanks": [
+   "merci",
+   "=thx"
+  ],
+  "anxious": [
+   "anxi",
+   "angoiss",
+   "stress",
+   "inquiet",
+   "inquièt",
+   "=peur",
+   "panique",
+   "paniqu",
+   "nerveu",
+   "pression",
+   "=tendu",
+   "=tendue",
+   "débord",
+   "flipp",
+   "trouille"
+  ],
+  "sad": [
+   "triste",
+   "tristesse",
+   "=seul",
+   "=seule",
+   "solitude",
+   "déprim",
+   "deprim",
+   "pleur",
+   "malheureu",
+   "cœur brisé",
+   "coeur brisé",
+   "coeur brise",
+   "=vide",
+   " manque",
+   "pas bien",
+   "va pas",
+   "mauvaise journée",
+   "journée difficile",
+   "=cafard",
+   "le moral",
+   "=déçu",
+   "=déçue"
+  ],
+  "angry": [
+   "colère",
+   "colere",
+   "énerv",
+   "enerv",
+   "furieu",
+   "agac",
+   "frustr",
+   "marre",
+   "=rage",
+   "saoul",
+   "soûl",
+   "insupport"
+  ],
+  "tomorrow": [
+   "demain"
+  ],
+  "sky": [
+   "=ciel",
+   "lune",
+   "étoile",
+   "etoile",
+   "=soleil",
+   "mercure",
+   "vénus",
+   "venus",
+   "=mars",
+   "saturne",
+   "jupiter",
+   "rétrograde",
+   "retrograde",
+   "planète",
+   "planete"
+  ],
+  "love": [
+   "amour",
+   "amoureu",
+   "couple",
+   "relation",
+   "copain",
+   "copine",
+   "petit ami",
+   "petite amie",
+   "=ex",
+   "rupture",
+   "rompu",
+   "rencontre",
+   "=date",
+   "=crush",
+   "=mari",
+   "=femme",
+   "célibat",
+   "celibat",
+   "=chéri",
+   "=chérie",
+   "=cheri",
+   "=cherie"
+  ],
+  "money": [
+   "argent",
+   "budget",
+   "dette",
+   "salaire",
+   "=payer",
+   "emprunt",
+   "crédit",
+   "credit",
+   "économ",
+   "econom",
+   "loyer",
+   "factur",
+   "fauché",
+   "fauche",
+   "financ",
+   "=sous",
+   "thune"
+  ],
+  "work": [
+   "travail",
+   "travaill",
+   "boulot",
+   "=taf",
+   "=job",
+   "carrière",
+   "carriere",
+   "patron",
+   "=chef",
+   "manager",
+   "promotion",
+   "entretien",
+   "exam",
+   "partiel",
+   "contrôle",
+   "=bac",
+   "étud",
+   "etud",
+   "école",
+   "ecole",
+   "=fac",
+   "université",
+   "universite",
+   "=cours",
+   "=prof",
+   "professeur",
+   "projet",
+   "deadline",
+   "devoirs",
+   "armée",
+   "collègue",
+   "collegue",
+   "bureau",
+   "lycée",
+   "lycee"
+  ],
+  "body": [
+   "santé",
+   "sante",
+   "=corps",
+   "fatigu",
+   "épuis",
+   "epuis",
+   "énergie",
+   "energie",
+   "malade",
+   "mal au",
+   "mal à",
+   "mal a la",
+   "douleur",
+   "dormir",
+   "sommeil",
+   "insomni",
+   "migraine",
+   "=crevé",
+   "=crevée",
+   "=crevé"
+  ],
+  "decide": [
+   "décid",
+   "decid",
+   "décision",
+   "decision",
+   "choisir",
+   "choix",
+   "dilemme",
+   "hésit",
+   "hesit",
+   "sais pas quoi faire",
+   "que faire",
+   "je dois",
+   "dois je"
+  ],
+  "happy": [
+   "heureu",
+   "content",
+   "génial",
+   "genial",
+   "=super",
+   "trop bien",
+   "incroyable",
+   "excité",
+   "excite",
+   "jai réussi",
+   "réussi",
+   "accepté",
+   "acceptée",
+   "bonne nouvelle",
+   "=cool",
+   "=joie",
+   "=top",
+   "=ravi",
+   "=ravie",
+   "merveilleu"
+  ],
+  "bored": [
+   "ennui",
+   "ennuy",
+   "barbant"
+  ],
+  "future": [
+   "avenir",
+   "futur",
+   "prédi",
+   "predi",
+   "prévision",
+   "prevision",
+   "horoscope",
+   "va se passer",
+   "mon signe",
+   "=destin",
+   "voyance"
+  ],
+  "insult": [
+   "stupide",
+   "=débile",
+   "=idiot",
+   "=idiote",
+   "=nul",
+   "=nulle",
+   "ta gueule",
+   "=con",
+   "=conne",
+   "inutile",
+   "=naze",
+   "=pourri",
+   "=poubelle"
+  ],
+  "greet": [
+   "=salut",
+   "=bonjour",
+   "=bonsoir",
+   "=coucou",
+   "=hello",
+   "=hey",
+   "comment vas tu",
+   "comment tu vas",
+   "=yo",
+   "=wesh",
+   "quoi de neuf"
+  ],
+  "dunno": [
+   "sais pas",
+   "=jsp",
+   "pas sûr",
+   "pas sur",
+   "pas sûre",
+   "peut être",
+   "=bof",
+   "aucune idée",
+   "=chais"
+  ],
+  "yes": [
+   "oui",
+   "ouais",
+   "ok",
+   "okay",
+   "daccord",
+   "dac",
+   "carrément",
+   "exactement",
+   "volontiers",
+   "allez",
+   "grave",
+   "stp",
+   "svp",
+   "évidemment",
+   "absolument"
+  ],
+  "no": [
+   "non",
+   "nan",
+   "nope",
+   "jamais",
+   "pas"
+  ]
+ },
+ "crisisWords": [
+  "suicid",
+  "envie de mourir",
+  "veux mourir",
+  "voudrais mourir",
+  "envie de me tuer",
+  "vais me tuer",
+  "veux me tuer",
+  "en finir",
+  "mettre fin à mes jours",
+  "mettre fin a mes jours",
+  "mettre fin à ma vie",
+  "plus envie de vivre",
+  "pas envie de vivre",
+  "veux plus vivre",
+  "veux pas vivre",
+  "me faire du mal",
+  "me blesser",
+  "automutil",
+  "scarif",
+  "me couper",
+  "aucune raison de vivre",
+  "mieux mort",
+  "mieux morte",
+  "disparaître pour toujours",
+  "disparaitre pour toujours"
+ ],
+ "ui": [
+  "Enregistré sur cet appareil.",
+  "Ce navigateur ne peut pas enregistrer. Tes choix resteront jusqu'à la fermeture de la page.",
+  "<fieldset class=\"opts signs\"><legend class=\"sr\">Choisis un signe</legend>",
+  "<fieldset class=\"opts ages\"><legend class=\"sr\">Tranche d'âge</legend>",
+  "<fieldset class=\"opts ages\"><legend class=\"sr\">Sujets</legend>",
+  "\">Retour</button>",
+  "<p class=\"eyebrow\" aria-hidden=\"true\">✦   ✦   ✦</p>",
+  "<p class=\"tag\">Un message de l'univers</p>",
+  "<p class=\"lede\">Chaque jour, une phrase qui te ramène à toi. Sans prophéties, sans promesses.</p></div>",
+  "<div class=\"foot\"><button class=\"btn press\" data-act=\"start\">Entrer</button><p class=\"note\">Sans inscription. Sans bruit. Tout reste sur ton appareil.</p></div></main>",
+  "<div class=\"stack\"><h2 class=\"h-screen\" tabindex=\"-1\" id=\"scr\">Quel est ton signe ?</h2><p class=\"lede\">Les dates sont sous chaque signe, au cas où tu hésites.</p></div>",
+  "<div class=\"section\"><div class=\"group\"><label class=\"cell\" for=\"ob-bd\"><span class=\"k\">Date de naissance</span><input id=\"ob-bd\" type=\"date\" min=\"1920-01-01\"></label></div><p class=\"gf\" id=\"bd-note\" role=\"status\">Facultatif. Seulement pour trouver ton signe, et la date n'est pas enregistrée.</p></div>",
+  "<div class=\"foot\"><button class=\"btn press\" data-act=\"finish\">Vers le message du jour</button><p class=\"note\">Tu pourras ajouter le reste plus tard, seulement si tu en as envie.</p></div></main>",
+  "Un message de l'univers",
+  "\">Pas maintenant</button>",
+  "<div class=\"card\" role=\"status\"><p class=\"card-t\">Tu as manqué un jour, et ta série continue</p><p class=\"note\">Un jour de pause par semaine ne la casse pas.</p></div>",
+  "<div class=\"card\"><p class=\"gh\" style=\"padding:0\">Ton pas du jour</p><p class=\"card-t\">",
+  "<div class=\"card\"><label class=\"card-t\" for=\"nd-name\">Comment on t'appelle ?</label><input class=\"input\" id=\"nd-name\" type=\"text\" maxlength=\"20\" autocomplete=\"given-name\" placeholder=\"Prénom ou surnom\"><div class=\"row\"><button class=\"btn small press\" data-act=\"nudge-name\">Enregistrer</button>",
+  "<div class=\"card\"><p class=\"card-t\">Recevoir ton message chaque matin à ",
+  " ?</p><p class=\"note\">Une notification par jour. Après une semaine sans ouvrir l'appli, elle s'arrête toute seule.</p><div class=\"row\"><button class=\"btn small press\" data-act=\"nudge-remind\">Oui, rappelle-moi</button>",
+  "<div class=\"card\"><p class=\"card-t\">De quoi ton message doit-il parler ?</p>",
+  "<div class=\"row\"><button class=\"btn small press\" data-act=\"nudge-topics\">Enregistrer</button>",
+  "<div class=\"card\"><p class=\"card-t\">Et ta tranche d'âge ? Seulement pour trouver le bon ton.</p>",
+  "<div class=\"card\"><p class=\"card-t\">C'est le week-end. Quelles ont été trois bonnes choses cette semaine ?</p><div class=\"row\"><button class=\"btn small press\" data-act=\"go-good\">Les écrire</button></div></div>",
+  "<main class=\"view home\" aria-label=\"Le message du jour\">",
+  " · Lune en ",
+  "<div class=\"stack\"><fieldset class=\"opts seg\"><legend class=\"sr\">Quel message aimerais-tu recevoir de l'univers ?</legend>",
+  "</fieldset><div class=\"pair\"><button class=\"btn press\" data-act=\"share\" data-what=\"line\">Partager le message</button>",
+  "\" id=\"quiet-open\" data-act=\"quiet\">Un moment calme</button></div>",
+  "<main class=\"view\" aria-label=\"Horoscope du jour\">",
+  "<p class=\"note\" style=\"font-size:14px\">Élément : ",
+  "<div class=\"section\"><p class=\"gh\">Le ciel en ce moment</p><div class=\"group\">",
+  "<div class=\"cell\"><span class=\"k\">Soleil</span><span class=\"v\">en ",
+  "<div class=\"cell\"><span class=\"k\">Lune</span><span class=\"v\">en ",
+  "<div class=\"cell\"><span class=\"k\">Phase de la Lune</span><span class=\"v\">",
+  " % éclairée",
+  "</span><span class=\"v\">en ",
+  " · rétrograde",
+  "</div><p class=\"gf\">Calculé sur ton appareil à partir des positions du Soleil, de la Lune et des planètes en ce moment, à environ un degré près.</p></div>",
+  "<div class=\"section\"><p class=\"gh\">Ton horoscope du jour</p><div class=\"group\"><div class=\"pad stack\">",
+  ">Écris-moi une version personnelle</button>",
+  "<div class=\"section\"><p class=\"gh\">Trois idées pour la journée</p><div class=\"group\">",
+  "<div class=\"section\"><p class=\"gh\">Et ton pas du jour ?</p><div class=\"group\"><div class=\"pad stack\">",
+  "<label class=\"note\" for=\"hs-step\" style=\"text-align:start\">Un petit pas, sous la forme « Quand… alors… ». Petit, ça compte aussi.</label>",
+  "<input class=\"input\" id=\"hs-step\" type=\"text\" maxlength=\"140\" placeholder=\"Par exemple : quand je finis le travail, je marche dix minutes\" value=\"",
+  "Mettre à jour",
+  "Enregistrer",
+  "Enregistré. Ton pas t'attendra sur l'écran d'accueil.",
+  "<button class=\"btn ghost press\" data-act=\"share\" data-what=\"horo\">Partager l'horoscope</button>",
+  "<p class=\"note\">Une inspiration pour la journée, pas une prévision. Prends ce qui te parle.</p></main>",
+  "Écrit par une IA à partir du ciel du jour.",
+  "Écrit à partir des vraies positions du Soleil, de la Lune et des planètes aujourd'hui.",
+  " Une IA peut écrire une version personnelle.",
+  "<span class=\"sr\">Tu as écrit : </span>",
+  "<span class=\"sr\">Réponse : </span>",
+  "Une IA répond ici. Pas une personne et pas un avis professionnel.",
+  "Des réponses courtes écrites à l'avance. Pas un avis professionnel.",
+  "Connexion…",
+  "Salut",
+  ". Qu'est-ce qui te passe par la tête aujourd'hui ?",
+  "<main class=\"chat\" aria-label=\"L'astrologue\">",
+  "<div class=\"chat-head\"><h1>L'astrologue · ",
+  "<div class=\"log\" id=\"log\" role=\"log\" aria-live=\"polite\" tabindex=\"0\" aria-label=\"Messages\">",
+  "<div class=\"quick\" role=\"group\" aria-label=\"Questions rapides\"><button type=\"button\" class=\"press\" id=\"quiet-chip\" data-act=\"quiet\">Un moment calme</button>",
+  "<form class=\"send\" data-form=\"chat\"><label class=\"sr\" for=\"chat-in\">Ton message</label><input class=\"input\" id=\"chat-in\" type=\"text\" maxlength=\"400\" autocomplete=\"off\" placeholder=\"Qu'est-ce qui te préoccupe ?\"><button type=\"submit\" class=\"press\" id=\"chat-send\" aria-label=\"Envoyer\">↑</button></form>",
+  "<div class=\"section\"><p class=\"gh\">Ma semaine</p><div class=\"group\"><div class=\"pad stack\">",
+  "<div class=\"week\" role=\"img\" aria-label=\"L'humeur des sept derniers jours\">",
+  "<p class=\"note\">☀️ joyeux · 🌧️ triste · 🌫️ inquiet · ✨ au hasard · 🌙 ouvert</p>",
+  "<button class=\"btn ghost small press\" data-act=\"share\" data-what=\"week\" style=\"align-self:center\">Partager ma semaine, sans révéler les phrases</button>",
+  "<div class=\"section\"><p class=\"gh\">Trois bonnes choses cette semaine</p><div class=\"group\">",
+  "Une petite chose qui a marché",
+  "Quelqu'un qui a été bon avec toi",
+  "Un moment qui en valait la peine",
+  "</div><p class=\"gf\" id=\"good-status\" role=\"status\">Enregistré uniquement sur ton appareil. Recommence chaque semaine.</p></div>",
+  "<main class=\"view\" aria-label=\"Mes réglages\">",
+  "<div class=\"stack\" style=\"gap:4px\"><h1 class=\"h-screen\">Mon signe</h1><p class=\"status\" id=\"me-status\" role=\"status\">Chaque changement est enregistré tout de suite.</p></div>",
+  "<div class=\"group\"><label class=\"cell\" for=\"me-name\"><span class=\"k\">Prénom</span><input id=\"me-name\" type=\"text\" maxlength=\"20\" autocomplete=\"given-name\" placeholder=\"Facultatif\" value=\"",
+  "<div class=\"section\"><p class=\"gh\">Signe</p>",
+  "<div class=\"section\"><p class=\"gh\">Tranche d'âge</p>",
+  "<div class=\"section\"><p class=\"gh\">De quoi parle ton message</p>",
+  "<p class=\"gf\">Sans sélection, tu reçois un message général.</p></div>",
+  "<label class=\"cell\" for=\"me-remind\"><span class=\"k\">Rappel quotidien</span><input class=\"switch\" type=\"checkbox\" role=\"switch\" id=\"me-remind\"",
+  "><span class=\"k\">Heure</span><input id=\"me-time\" type=\"time\" value=\"",
+  "Une notification par jour, à l'heure choisie. Si tu n'ouvres pas l'appli pendant une semaine, les rappels s'arrêtent tout seuls.",
+  "Une page web ne peut pas envoyer de notifications. Ta préférence est enregistrée, et une vraie notification ne marche que dans l'appli installée.",
+  "<button class=\"cell btnrow press\" data-act=\"clear-chat\">Supprimer la conversation</button>",
+  "<div class=\"pad stack\" style=\"text-align:center\"><p style=\"font-weight:600\">Supprimer ton prénom, ton signe, ta série et la conversation ?</p><div class=\"row\"><button class=\"btn small press\" data-act=\"reset-yes\">Oui, tout supprimer</button><button class=\"btn ghost small press\" data-act=\"reset-no\">Annuler</button></div></div>",
+  "<button class=\"cell btnrow danger press\" data-act=\"reset\">Recommencer à zéro</button>",
+  "<span class=\"streak\" title=\"Jours d'affilée où tu as ouvert l'appli\">",
+  " jours d'affilée",
+  "Bon retour",
+  "Premier jour",
+  "<span class=\"sr\">Réponse : </span><span class=\"typing\" aria-label=\"En train d'écrire\"><i></i><i></i><i></i></span>",
+  "Il y a trop de demandes en ce moment. Réessaie dans une minute.",
+  "Écriture…",
+  "Réessayer",
+  "L'écriture a échoué. Tu peux réessayer.",
+  "L'horoscope du jour, ",
+  "”\n",
+  "",
+  "Soleil en ",
+  "Ma semaine",
+  "Lune en ",
+  "Choisis Instagram, Facebook ou une autre appli.",
+  "L'image sera enregistrée, et de là tu pourras la publier en story.",
+  "Le bouton enregistre ou partage l'image. De là, publie-la en story Instagram ou Facebook.",
+  "Un appui long sur l'image l'enregistre. De là, publie-la en story Instagram ou Facebook.",
+  "L'image a été enregistrée. Publie-la depuis ta galerie en story Instagram ou Facebook.",
+  "L'image est prête. Publie-la maintenant en story.",
+  "Un instant, une fenêtre d'enregistrement est déjà ouverte.",
+  "L'enregistrement n'est pas disponible ici. Un appui long sur l'image l'enregistre.",
+  "Le texte a été copié. Tu peux le coller où tu veux.",
+  "La copie est bloquée ici.",
+  "<div class=\"q-top\"><button class=\"link press\" type=\"button\" data-q=\"close\">Fermer</button><span class=\"note\">Étape ",
+  " sur 3</span></div>",
+  "<div class=\"stack\" style=\"gap:8px\"><h2 id=\"quiet-t\" tabindex=\"-1\">Un moment calme</h2><p class=\"lede\">Inspire par le nez, encore une petite inspiration, et une longue expiration par la bouche.</p></div>",
+  "<div class=\"foot\"><button class=\"btn press\" type=\"button\" data-q=\"to-ground\">Continuer</button><button class=\"btn ghost press\" type=\"button\" data-q=\"more\">Encore une minute de respiration</button><p class=\"note\">Tu peux t'arrêter à tout moment.</p></div>",
+  "<div class=\"stack\" style=\"gap:8px\"><h2 id=\"quiet-t\" tabindex=\"-1\">Qu'y a-t-il autour de toi ?</h2><p class=\"lede\">Pas besoin d'écrire. Remarque, simplement, et touche pour chaque chose trouvée.</p></div><div class=\"q-mid\"><ul class=\"q-list\">",
+  "<span aria-hidden=\"true\">✓</span><span class=\"sr\"> (trouvé)</span>",
+  "Trouvé ",
+  ", reste ",
+  "Commence ici",
+  "</ul></div><div class=\"foot\"><button class=\"btn big press\" type=\"button\" data-q=\"found\" id=\"q-found-btn\">J'en ai trouvé une autre</button><button class=\"btn ghost press\" type=\"button\" data-q=\"to-name\">Passer à l'étape suivante</button></div>",
+  "<h2 id=\"quiet-t\" tabindex=\"-1\" style=\"font-size:clamp(1.35rem,6.4vw,1.7rem)\">Qu'est-ce qui ressemble le plus à ce que tu ressens maintenant ?</h2><div class=\"q-grid\" role=\"group\" aria-labelledby=\"quiet-t\">",
+  "<div class=\"stack\" style=\"gap:10px\"><p class=\"note\" id=\"q-after-l\" style=\"font-size:15px\">Et maintenant, par rapport à avant ?</p><div class=\"q-grid after\" role=\"group\" aria-labelledby=\"q-after-l\">",
+  "Plus facile",
+  "Pareil",
+  "Plus difficile",
+  "<a class=\"btn press\" href=\"tel:1201\">Appeler ERAN 1201 (Israël)</a>",
+  "<button class=\"btn small press\" type=\"button\" data-q=\"again\" style=\"align-self:center\">Encore une minute de respiration</button>",
+  "<div class=\"foot\"><p class=\"note\">Ce n'est pas une thérapie. Si c'est trop lourd : en Israël, ERAN répond à toute heure au 1201 ; en France, le 3114 ; ailleurs, findahelpline.com.</p><button class=\"btn press\" type=\"button\" data-q=\"close\">Terminé</button></div>",
+  "Tu peux continuer",
+  "ou prendre une autre minute",
+  "La minute est terminée",
+  "Environ ",
+  " secondes restantes",
+  "Enchanté, ",
+  "Demain, ton message en parlera déjà",
+  "À demain à ",
+  "Les notifications sont bloquées. Tu peux les autoriser dans les réglages du téléphone.",
+  "La conversation a été supprimée.",
+  "Merci",
+  "Ton signe : ",
+  ". Tu peux continuer.",
+  "Enregistré uniquement sur ton appareil.",
+  "Langue",
+  "Quel message te correspond maintenant ?",
+  "Partager en story",
+  "Élément {el}",
+  "Écris mon horoscope du jour"
+ ],
+ "plus": {
+  "pill": "Débloquer un vrai astrologue · BESORA+",
+  "on": "BESORA+ actif",
+  "title": "Un astrologue qui connaît le ciel du jour, et toi",
+  "f1": "Conversation libre avec l'astrologue",
+  "f1s": "De vraies réponses, selon ton signe et la position de la Lune et des planètes aujourd'hui.",
+  "f2": "Un horoscope personnel chaque matin",
+  "f2s": "Écrit pour toi, avec ton prénom, ton signe et les sujets choisis.",
+  "f3": "Sans publicité, jamais",
+  "f3s": "Juste ton message, sans bruit.",
+  "year": "Annuel",
+  "month": "Mensuel",
+  "best": "Le plus avantageux",
+  "perYear": "{price} par an",
+  "perMonth": "{price} par mois",
+  "cancel": "Résiliable à tout moment",
+  "trialBtn": "Commencer {n} jours gratuits",
+  "buyBtn": "S'abonner",
+  "trialThen": "{n} jours gratuits, puis {price}.",
+  "renew": "Renouvellement automatique jusqu'à résiliation dans les réglages Apple ou Google, au moins 24 heures avant la fin de la période.",
+  "free": "Toujours gratuit : la phrase du jour, l'horoscope, le moment calme et les numéros d'aide en cas de détresse.",
+  "restore": "Restaurer les achats",
+  "terms": "Conditions d'utilisation",
+  "privacy": "Confidentialité",
+  "close": "Fermer",
+  "plans": "Choisis une formule",
+  "wait": "Confirmation…",
+  "welcome": "Tout est ouvert. BESORA+ est actif.",
+  "noRestore": "Aucun achat précédent n'a été trouvé pour ce compte.",
+  "restored": "Achat restauré. BESORA+ est actif.",
+  "failed": "L'achat n'a pas abouti. Tu peux réessayer.",
+  "appOnly": "L'abonnement est disponible dans l'appli installée depuis l'App Store ou Google Play.",
+  "loading": "Chargement des prix…",
+  "offer": "Envie d'une réponse qui comprend vraiment ce que tu as écrit ? L'astrologue IA est ouvert avec BESORA+.",
+  "offerBtn": "Voir BESORA+",
+  "limit": "Tu as atteint la limite du jour. On continue demain.",
+  "mine": "Mon abonnement",
+  "manage": "Gérer l'abonnement",
+  "active": "Actif",
+  "open": "Ouvrir BESORA+",
+  "naName": "Sans publicité seulement",
+  "naSub": "Sans l'astrologue ni l'horoscope personnel",
+  "naWelcome": "Publicités supprimées. Merci !",
+  "naRestored": "Achat restauré. Sans publicité.",
+  "naOpen": "Supprimer les publicités"
+ }
+}

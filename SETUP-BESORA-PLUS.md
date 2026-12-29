@@ -1,0 +1,90 @@
+# BESORA 1.2: מנוי BESORA+, הקמה צעד אחרי צעד
+
+העדכון הזה כולל את כל מה שיש ב-1.1 (חמש שפות ושני סבבי העיצוב), ובנוסף את המנוי.
+שום דבר מכאן לא עולה לחנויות לפני ש-1.0 מאושרת, ולא בלי אישור של רן.
+
+## איך זה עובד
+- **בחינם, כמו היום:** המשפט היומי, ההורוסקופ, הרגע השקט, השבוע שלי ומספרי עזרה. האסטרולוג עונה בתשובות שנכתבו מראש.
+- **BESORA+ (מנוי שנתי או חודשי):** אסטרולוג AI אמיתי והורוסקופ אישי. הם נכתבים בשרת קטן שלנו, שמדבר עם Claude.
+- **מצוקה:** הודעה במצוקה לא נשלחת אף פעם ל-AI. האפליקציה עונה עליה מיד עם מספרי עזרה, כמו היום.
+- **מפתחות:**
+  - האפליקציה מכירה רק את המפתחות הציבוריים של RevenueCat.
+  - המפתחות הסודיים (Anthropic, ו-RevenueCat secret) נמצאים רק בשרת.
+  - השרת בודק בכל בקשה שיש מנוי פעיל, ושומר מכסה יומית: 60 הודעות ו-3 הורוסקופים למנוי.
+
+## מה בחבילה
+- `www/`: האפליקציה. מסך המנוי, הרכישה, השחזור, "המנוי שלי" ותרגום לחמש השפות.
+- `www/privacy.html`, `www/terms.html`: מדיניות פרטיות מעודכנת ותנאי שימוש. תנאי השימוש הם טיוטה.
+- `server/`: פונקציית השרת (`netlify/functions/astro.mjs`) ו-11 בדיקות. בתיקייה `public/` נמצא גם האתר עצמו, כולל באנר הלידים, כדי שהכול יעלה יחד.
+- `tests/`: 176 בדיקות לאפליקציה, כולל 14 בדיקות מנוי (`plus.test.js`).
+
+## חלק 1: מה רק רן יכול לעשות
+1. **אפל, הסכם תשלומים:** ב-App Store Connect, תחת Business, חותמים על Paid Apps Agreement וממלאים פרטי בנק ומס. בלי זה אי אפשר למכור מנויים.
+2. **גוגל, פרופיל תשלומים:** ב-Play Console, תחת הגדרות ופרופיל תשלומים, יוצרים חשבון סוחר.
+3. **Anthropic:** פותחים חשבון ב-console.anthropic.com ויוצרים מפתח API.
+   - מגדירים מגבלת הוצאה חודשית (Spend limit), כדי שלא יהיו הפתעות.
+   - את המחיר לכל הודעה כדאי לבדוק בעמוד המחירים של Anthropic, ולוודא שהמנוי מכסה אותו.
+4. **RevenueCat:** פותחים חשבון חינמי ב-revenuecat.com.
+
+## חלק 2: מוצרים בחנויות
+מזהי המוצרים (אפשר לשנות, אבל צריך לשנות בכל המקומות):
+- `besora_plus_yearly`: שנתי, ₪99.90, עם ניסיון חינם של שבוע.
+- `besora_plus_monthly`: חודשי, ₪14.90.
+
+**אפל** (App Store Connect, אצל BESORA, תחת Subscriptions):
+- יוצרים קבוצת מנויים בשם BESORA+ ובתוכה שני מנויים מתחדשים אוטומטית.
+- לכל מנוי מוסיפים מחיר, שם ותיאור בכל שפה, וצילום מסך של מסך המנוי לבדיקה.
+- לשנתי מוסיפים Introductory Offer: חינם לשבוע.
+
+**גוגל** (Play Console, אצל BESORA, תחת מוצרים ומינויים):
+- יוצרים מינוי `besora_plus` עם שתי תוכניות בסיס: yearly ו-monthly.
+- לתוכנית השנתית מוסיפים מבצע של ניסיון חינם ל-7 ימים.
+
+## חלק 3: הקמת RevenueCat
+1. **פרויקט ואפליקציות:** יוצרים פרויקט BESORA ומוסיפים שתי אפליקציות:
+   - iOS: ‏`com.ran.besora`, מחובר עם מפתח In-App Purchase מ-App Store Connect.
+   - Android: ‏`com.ran.besora`, מחובר עם Service Account מ-Google Cloud.
+2. **Entitlement:** יוצרים entitlement בשם `plus` (בדיוק בכתיב הזה) ומחברים אליו את שני המוצרים בשתי החנויות.
+3. **Offering:** יוצרים offering בשם `default` עם שתי חבילות: Annual (`$rc_annual`) ו-Monthly (`$rc_monthly`).
+4. **המפתחות:**
+   - את המפתחות הציבוריים (`appl_...` ו-`goog_...`) מדביקים ב-`www/index.html`, ב-`CONFIG.plus`, במקום `REPLACE`.
+   - את המפתח הסודי (`sk_...`) לא מכניסים לאפליקציה. הוא נכנס לשרת בלבד, בחלק 4.
+
+## חלק 4: השרת (Netlify, באותו אתר besora148.netlify.app)
+גרירה של תיקייה ל-Netlify לא מעלה פונקציות, ולכן מעלים בדרך אחרת:
+- **דרך A, מהמחשב:** בתוך תיקיית `server` מריצים:
+  ```
+  npm install
+  npx netlify-cli login
+  npx netlify-cli link        (בוחרים את האתר besora148)
+  npx netlify-cli deploy --prod
+  ```
+- **דרך B:** מחברים את האתר ב-Netlify לריפו ב-GitHub שמכיל את תיקיית `server`.
+
+אחר כך, ב-Netlify, תחת Site configuration ואז Environment variables, מוסיפים:
+- `ANTHROPIC_API_KEY`: המפתח מ-Anthropic.
+- `REVENUECAT_SECRET_KEY`: המפתח הסודי `sk_...` מ-RevenueCat.
+- אופציונלי: `BESORA_MODEL` (ברירת המחדל claude-haiku-5-5), `BESORA_DAILY_CHAT` ו-`BESORA_DAILY_HORO`.
+
+בדיקה: פנייה ל-`https://besora148.netlify.app/api/astro` בלי גוף צריכה להחזיר 405 או 400, ולא 404.
+
+אחרי ההעלאה של האתר בדרך הזו כדאי לוודא שהטופס של באנר הלידים עדיין מופיע ב-Netlify, תחת Forms.
+
+## חלק 5: הריפו ו-Codemagic
+1. ב-`package.json` של הריפו מוסיפים ל-dependencies:
+   `"@revenuecat/purchases-capacitor": "11.3.3"`
+   זו הגרסה האחרונה שתומכת ב-Capacitor 7. גרסה 12 ומעלה דורשת Capacitor 8.
+2. מחליפים את `www/` ואת `assets/` בתיקיות מהחבילה.
+3. **iOS:** הרכישה דורשת את היכולת In-App Purchase ב-App ID. בדרך כלל היא פעילה כברירת מחדל. אם הבנייה נכשלת על זה, מפעילים אותה ב-developer.apple.com, אצל ה-Identifier של `com.ran.besora`.
+4. מספר גרסה 1.2, באותה שיטה שמתוארת ב-UPDATE-1.1.md.
+
+## חלק 6: לפני שליחה לבדיקה
+- **בדיקת רכישות אמיתית:**
+  - אפל: חשבון Sandbox, ב-TestFlight.
+  - גוגל: License testers, בבדיקה הסגורה.
+- **עדכון בחנויות:**
+  - אפל, תחת App Privacy: מוסיפים User Content (הודעות) ו-Purchases, לצורך App Functionality, לא למעקב.
+  - גוגל, תחת Data safety: אותו דבר.
+  - שאלון סיווג הגיל: לעבור שוב, כי עכשיו יש צ'אט AI.
+  - קישור לתנאי השימוש (`/terms.html`): באפל, בתיאור האפליקציה או בשדה ה-EULA.
+- **הערה לבודקי אפל ב-App Review:** "BESORA+ is an auto-renewable subscription. The free version works fully without it. AI answers are generated by Claude through our server, and distress messages are never sent to the AI; they are answered with local help numbers."

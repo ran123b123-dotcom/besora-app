@@ -1,0 +1,11 @@
+{
+  "name": "besora-tests",
+  "private": true,
+  "scripts": {
+    "test": "node pure.test.js ../www/index.html && node ui.test.js ../www/index.html && node midnight.test.js ../www/index.html && node quiet.test.js ../www/index.html && node v4.test.js ../www/index.html && node i18n.test.js ../www/index.html && node goals.test.js ../www/index.html && node plus.test.js ../www/index.html && node noads.test.js ../www/index.html"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "astronomy-engine": "^2.1.19"
+  }
+}

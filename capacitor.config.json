@@ -1,0 +1,10 @@
+{
+  "appId": "com.ran.besora",
+  "appName": "BESORA",
+  "webDir": "www",
+  "ios": { "contentInset": "never", "backgroundColor": "#2A0A24" },
+  "android": { "backgroundColor": "#2A0A24" },
+  "plugins": {
+    "LocalNotifications": { "iconColor": "#E9C46A" }
+  }
+}

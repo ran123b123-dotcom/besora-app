@@ -1,0 +1,79 @@
+# BESORA – בשורה מהיקום. Capacitor 7; the native projects are generated on every build.
+# Builds start by hand in Codemagic (no automatic triggers). Nothing is submitted for review automatically.
+workflows:
+  ios-testflight:
+    name: iOS to TestFlight
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: Codemagic
+    environment:
+      groups:
+        - besora_ios          # CERT_KEY_B64 (same as the 1.0 setup), and later ADMOB_APP_ID_IOS
+      xcode: 26.6             # same as 148: Xcode 27.2 builds crashed at launch
+      node: 20
+      cocoapods: default
+      vars:
+        APP_STORE_APPLE_ID: "6834397975"
+        APP_VERSION: "1.3"
+        BUNDLE_ID: "com.ran.besora"
+        WIDGET_BUNDLE_ID: "com.ran.besora.widget"
+    scripts:
+      - name: Tests
+        script: |
+          npm ci
+          cd tests && npm install --no-audit --no-fund && npm test
+      - name: Build number
+        script: |
+          LATEST=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" || echo 0)
+          echo "BUILD_NUMBER=$((LATEST + 1))" >> $CM_ENV
+      - name: Native project, icons, widget
+        script: npm run native:ios
+      - name: Signing (app + widget)
+        script: |
+          keychain initialize
+          echo "$CERT_KEY_B64" | base64 --decode > "$HOME/cm_key.pem"
+          app-store-connect fetch-signing-files "$BUNDLE_ID" --type IOS_APP_STORE --create --certificate-key=@file:"$HOME/cm_key.pem"
+          app-store-connect fetch-signing-files "$WIDGET_BUNDLE_ID" --type IOS_APP_STORE --create --certificate-key=@file:"$HOME/cm_key.pem"
+          keychain add-certificates
+          xcode-project use-profiles
+      - name: Pods
+        script: cd ios/App && pod install
+      - name: Build ipa
+        script: |
+          xcode-project build-ipa --workspace ios/App/App.xcworkspace --scheme App
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false
+        submit_to_app_store: false
+
+  android-release:
+    name: Android release (aab)
+    instance_type: mac_mini_m2
+    max_build_duration: 45
+    environment:
+      android_signing:
+        - besora_upload       # the upload key Google Play already knows for com.ran.besora
+      groups:
+        - besora_android      # later ADMOB_APP_ID_ANDROID
+      node: 20
+      java: 21
+      vars:
+        APP_VERSION: "1.3"
+    scripts:
+      - name: Tests
+        script: |
+          npm ci
+          cd tests && npm install --no-audit --no-fund && npm test
+      - name: Build number
+        script: echo "BUILD_NUMBER=$((PROJECT_BUILD_NUMBER + 20))" >> $CM_ENV   # 1.0 used build + 10
+      - name: Native project, icons, widget
+        script: npm run native:android
+      - name: Build aab
+        script: cd android && ./gradlew bundleRelease
+    artifacts:
+      - android/app/build/outputs/**/*.aab
