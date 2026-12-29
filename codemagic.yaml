@@ -63,7 +63,7 @@ workflows:
     max_build_duration: 45
     environment:
       android_signing:
-        - besora_upload       # the upload key Google Play already knows for com.ran.besora
+        - spark148_keystore   # com.ran.besora was uploaded with this key (Play upload certificate SHA-256 70:1F:00:55…)
       node: 22
       java: 21
       vars:
