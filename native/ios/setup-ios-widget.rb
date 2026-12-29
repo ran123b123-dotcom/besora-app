@@ -82,6 +82,14 @@ unless widget
   app.add_dependency(widget)
 end
 
+# Copy the extension before CocoaPods' script phases, or Xcode reports "Cycle inside App".
+embed = app.copy_files_build_phases.find { |p| p.name == 'Embed Foundation Extensions' }
+if embed
+  app.build_phases.delete(embed)
+  res = app.build_phases.index(app.resources_build_phase) || (app.build_phases.length - 1)
+  app.build_phases.insert(res + 1, embed)
+end
+
 app_cfg = app.build_configurations.first.build_settings
 widget.build_configurations.each do |c|
   b = c.build_settings
