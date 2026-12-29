@@ -23,7 +23,7 @@ workflows:
         WIDGET_BUNDLE_ID: "com.ran.besora.widget"
         # "1" adds the iOS home-screen widget. It needs the App Group group.com.ran.besora on
         # com.ran.besora and com.ran.besora.widget in the Apple Developer portal first (SETUP-1.3.md).
-        BESORA_WIDGET: "0"
+        BESORA_WIDGET: "1"
     scripts:
       - name: Tests
         script: |
