@@ -14,7 +14,7 @@ workflows:
         distribution_type: app_store
         bundle_identifier: com.ran.besora
       xcode: 26.6             # same as 148: Xcode 27.2 builds crashed at launch
-      node: 20
+      node: 22
       cocoapods: default
       vars:
         APP_STORE_APPLE_ID: "6834397975"
@@ -58,7 +58,7 @@ workflows:
     environment:
       android_signing:
         - besora_upload       # the upload key Google Play already knows for com.ran.besora
-      node: 20
+      node: 22
       java: 21
       vars:
         APP_VERSION: "1.3"
