@@ -5,7 +5,7 @@
   "description": "BESORA – בשורה מהיקום",
   "scripts": {
     "test": "cd tests && npm test",
-    "native:ios": "npx cap add ios || true; npx capacitor-assets generate --ios; npx cap sync ios; python3 native/setup-native.py ios; ruby native/ios/setup-ios-widget.rb",
+    "native:ios": "npx cap add ios || true; npx capacitor-assets generate --ios; npx cap sync ios; python3 native/setup-native.py ios; if [ \"$BESORA_WIDGET\" = \"1\" ]; then ruby native/ios/setup-ios-widget.rb; else echo \"iOS widget skipped (set BESORA_WIDGET=1 after the App Group is set up)\"; fi",
     "native:android": "npx cap add android || true; npx capacitor-assets generate --android; npx cap sync android; python3 native/setup-native.py android; python3 native/android/setup-android-widget.py"
   },
   "dependencies": {
