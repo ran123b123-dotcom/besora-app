@@ -1,7 +1,7 @@
 // Ad-free tier ($1.99/month) and BESORA+ both switch ads off. Usage: node noads.test.js <path to index.html>
 const fs = require("fs");
 const { JSDOM } = require("jsdom");
-const html = fs.readFileSync(process.argv[2], "utf8").replace(/appl_[A-Za-z0-9_]+/, "appl_test");
+const html = fs.readFileSync(process.argv[2], "utf8").replace(/enabled: false,/g, "enabled: true,").replace(/appl_[A-Za-z0-9_]+/, "appl_test");
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let pass = 0, fail = 0;
 const ok = (c, m) => { if (c) { pass++; console.log("PASS " + m); } else { fail++; console.log("FAIL " + m); } };

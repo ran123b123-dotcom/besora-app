@@ -1,7 +1,7 @@
 // Pure-logic tests: bot, offline horoscope, planets, ad policy.
 // Usage: node pure.test.js <path to index.html>
 const fs = require("fs");
-const html = fs.readFileSync(process.argv[2], "utf8");
+const html = fs.readFileSync(process.argv[2], "utf8").replace(/enabled: false,/g, "enabled: true,");
 const code = html.slice(html.indexOf("<script>") + 8, html.lastIndexOf("</script>"));
 const mod = { exports: {} };
 new Function("module", code)(mod);

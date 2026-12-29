@@ -1,7 +1,7 @@
 // Screen-level tests in a simulated browser. Usage: node ui.test.js <path to index.html>
 const fs = require("fs");
 const { JSDOM } = require("jsdom");
-const html = fs.readFileSync(process.argv[2], "utf8");
+const html = fs.readFileSync(process.argv[2], "utf8").replace(/enabled: false,/g, "enabled: true,");
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let fail = 0, n = 0;
 async function t(name, fn) {

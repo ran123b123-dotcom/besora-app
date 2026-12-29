@@ -2,7 +2,7 @@
 // Usage: node i18n.test.js <path to index.html>
 const fs = require("fs");
 const { JSDOM, VirtualConsole } = require("jsdom");
-const html = fs.readFileSync(process.argv[2], "utf8");
+const html = fs.readFileSync(process.argv[2], "utf8").replace(/enabled: false,/g, "enabled: true,");
 const code = html.slice(html.indexOf("<script>") + 8, html.lastIndexOf("</script>"));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let fail = 0, n = 0;

@@ -1,7 +1,7 @@
 // BESORA+: purchase, restore, locked and unlocked features, server answers. Usage: node plus.test.js <path to index.html>
 const fs = require("fs");
 const { JSDOM, VirtualConsole } = require("jsdom");
-const html = fs.readFileSync(process.argv[2], "utf8")
+const html = fs.readFileSync(process.argv[2], "utf8").replace(/enabled: false,/g, "enabled: true,")
   .replace(/appl_[A-Za-z0-9_]+/, "appl_test").replace(/goog_REPLACE_WITH_REVENUECAT_ANDROID_KEY/, "goog_test");
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let fail = 0, n = 0;

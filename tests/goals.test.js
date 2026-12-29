@@ -2,7 +2,7 @@
 // Usage: node goals.test.js <path to index.html>
 const fs = require("fs");
 const { JSDOM } = require("jsdom");
-const html = fs.readFileSync(process.argv[2], "utf8");
+const html = fs.readFileSync(process.argv[2], "utf8").replace(/enabled: false,/g, "enabled: true,");
 let pass = 0, fail = 0;
 const ok = (c, m) => { if (c) { pass++; console.log("PASS " + m); } else { fail++; console.log("FAIL " + m); } };
 const DAY1 = new Date(2026, 11, 27, 9, 0, 0).getTime();

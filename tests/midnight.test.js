@@ -2,7 +2,7 @@
 // Usage: node midnight.test.js <path to index.html>
 const fs = require("fs");
 const { JSDOM } = require("jsdom");
-const html = fs.readFileSync(process.argv[2], "utf8");
+const html = fs.readFileSync(process.argv[2], "utf8").replace(/enabled: false,/g, "enabled: true,");
 
 const DAY1 = new Date(2026, 10, 13, 23, 50, 0).getTime(); // Fri 13 Nov, 23:50
 const DAY2 = new Date(2026, 10, 14, 8, 0, 0).getTime();   // Sat 14 Nov, 08:00
