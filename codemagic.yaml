@@ -8,11 +8,13 @@ workflows:
     integrations:
       app_store_connect: Codemagic
     environment:
-      # Codemagic signs with the "besora_distribution" certificate it already holds,
-      # and fetches the App Store profiles for com.ran.besora and the widget (com.ran.besora.widget).
+      # Signing files stored in Codemagic (Settings > Code signing identities).
       ios_signing:
-        distribution_type: app_store
-        bundle_identifier: com.ran.besora
+        provisioning_profiles:
+          - besora_appstore
+          - besora_widget_appstore
+        certificates:
+          - besora_distribution
       xcode: 26.6             # same as 148: Xcode 27.2 builds crashed at launch
       node: 22
       cocoapods: default
