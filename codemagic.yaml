@@ -8,8 +8,11 @@ workflows:
     integrations:
       app_store_connect: Codemagic
     environment:
-      groups:
-        - besora_ios          # CERT_KEY_B64 (same as the 1.0 setup), and later ADMOB_APP_ID_IOS
+      # Codemagic signs with the "besora_distribution" certificate it already holds,
+      # and fetches the App Store profiles for com.ran.besora and the widget (com.ran.besora.widget).
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.ran.besora
       xcode: 26.6             # same as 148: Xcode 27.2 builds crashed at launch
       node: 20
       cocoapods: default
@@ -29,16 +32,10 @@ workflows:
           echo "BUILD_NUMBER=$((LATEST + 1))" >> $CM_ENV
       - name: Native project, icons, widget
         script: npm run native:ios
-      - name: Signing (app + widget)
-        script: |
-          keychain initialize
-          echo "$CERT_KEY_B64" | base64 --decode > "$HOME/cm_key.pem"
-          app-store-connect fetch-signing-files "$BUNDLE_ID" --type IOS_APP_STORE --create --certificate-key=@file:"$HOME/cm_key.pem"
-          app-store-connect fetch-signing-files "$WIDGET_BUNDLE_ID" --type IOS_APP_STORE --create --certificate-key=@file:"$HOME/cm_key.pem"
-          keychain add-certificates
-          xcode-project use-profiles
       - name: Pods
         script: cd ios/App && pod install
+      - name: Signing (app + widget)
+        script: xcode-project use-profiles
       - name: Build ipa
         script: |
           xcode-project build-ipa --workspace ios/App/App.xcworkspace --scheme App
@@ -58,8 +55,6 @@ workflows:
     environment:
       android_signing:
         - besora_upload       # the upload key Google Play already knows for com.ran.besora
-      groups:
-        - besora_android      # later ADMOB_APP_ID_ANDROID
       node: 20
       java: 21
       vars:
