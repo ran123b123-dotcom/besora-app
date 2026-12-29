@@ -545,6 +545,7 @@ var CONFIG = {
   /* BESORA+ subscription. The two RevenueCat keys are PUBLIC SDK keys (appl_..., goog_...), safe in the app.
      The secret keys stay on the server only. See SETUP-BESORA-PLUS.md. */
   plus: {
+    enabled: false,   // 1.3 ships without BESORA+; set true once the server keys are in Netlify
     api: "https://besora148.netlify.app/api/astro",
     rcIos: "appl_ZQeClYrDTsHRZfvXAsbuKCRTmTR",
     rcAndroid: "goog_REPLACE_WITH_REVENUECAT_ANDROID_KEY",
@@ -556,6 +557,7 @@ var CONFIG = {
     privacy: "https://besora148.netlify.app/privacy.html"
   },
   admob: {
+    enabled: false,   // 1.3 ships without ads; set true with real AdMob ids (the ad-free plan appears with it)
     ios: "ca-app-pub-3940256099942544/4411468910",      // Google's public TEST interstitial id
     android: "ca-app-pub-3940256099942544/1033173712",  // Google's public TEST interstitial id
     testing: true,        // set false only together with your real ad unit ids
@@ -1119,7 +1121,8 @@ function syncReminder(ask){
 }
 var adReady=false, adBusy=false, adLast=Date.now(), adTabs=0, adInit=null;
 function adFree(){ return PLUS.active||PLUS.noads; }
-function adsAllowed(){ return NATIVE&&!!NP.AdMob&&st.stage==="app"&&!adFree()&&adPolicy(st.profile.age).show; }
+function plusOn(){ return CONFIG.plus.enabled!==false; }
+function adsAllowed(){ return CONFIG.admob.enabled!==false&&NATIVE&&!!NP.AdMob&&st.stage==="app"&&!adFree()&&adPolicy(st.profile.age).show; }
 function adPrep(){
   if(!adInit||!adsAllowed()||adReady||adBusy) return;
   adBusy=true;
@@ -1221,6 +1224,7 @@ function plusFrom(ci){
 }
 /* Runs once at launch. In a browser, or before the keys are set, it does nothing and the app stays free. */
 function plusInit(){
+  if(!plusOn()) return Promise.resolve();
   var rc=RC(), key=rcKey(); if(!NATIVE||!rc||!key) return Promise.resolve();
   PLUS.can=true;
   return rc.configure({apiKey:key}).then(function(){
@@ -1303,6 +1307,7 @@ function pwRestore(){
   rc.restorePurchases().then(function(r){ plusFrom(r&&r.customerInfo); setText("pw-terms",PLUS.active?PT.restored:PLUS.noads?PT.naRestored:PT.noRestore); if(PLUS.active||PLUS.noads) setTimeout(function(){ closePlus(); render(); },900); },function(){ setText("pw-terms",PT.failed); });
 }
 function plusRow(){
+  if(!plusOn()) return '';
   return '<div class="section"><p class="gh">'+esc(PT.mine)+'</p><div class="group">'+
     (PLUS.active
       ?'<div class="cell"><span class="k">BESORA+</span><span class="v">'+esc(PT.active)+'</span></div>'+(PLUS.mgmt?'<a class="cell btnrow press" href="'+esc(PLUS.mgmt)+'" target="_blank" rel="noopener">'+esc(PT.manage)+'</a>':'')
@@ -1439,7 +1444,7 @@ function viewHoroscope(){
     U[30]+ELN(s.el)+' · '+s.dates+'</p></div>';
   var mineH=U[39]+
       '<p class="ai-text" id="horo-text" aria-live="polite">'+esc(horoText())+'</p>'+
-      '<button class="btn press lockb" id="horo-btn" data-act="'+(ai||PLUS.active?"horo":"plus")+'"'+(horoValid()?" hidden":"")+'>'+(ai||PLUS.active?"":LOCK_SVG)+U[149]+(ai||PLUS.active?"":'<small class="ltr" lang="en">BESORA+</small>')+'</button>'+
+      (!ai&&!plusOn()?'':'<button class="btn press lockb" id="horo-btn" data-act="'+(ai||PLUS.active?"horo":"plus")+'"'+(horoValid()?" hidden":"")+'>'+(ai||PLUS.active?"":LOCK_SVG)+U[149]+(ai||PLUS.active?"":'<small class="ltr" lang="en">BESORA+</small>')+'</button>')+
       '<p class="note" id="horo-note">'+horoNote()+'</p>'+
     '</div></div></div>';
   var skyH=U[31]+
@@ -1472,7 +1477,7 @@ function chatNote(){ if(PLUS.active) return U[55]; return aiState==="ready"?U[55
 function viewChat(){
   var p=st.profile, hello={r:"bot",t:U[58]+(p.name?" "+p.name:"")+U[59]};
   return U[60]+
-    U[61]+MARK+'</h1><p class="note" id="chat-note">'+chatNote()+'</p>'+(ai?'':PLUS.active?'<span class="plus-pill on">'+esc(PT.on)+'</span>':'<button class="plus-pill press" data-act="plus">'+LOCK_SVG+esc(PT.pill)+'</button>')+'</div>'+
+    U[61]+MARK+'</h1><p class="note" id="chat-note">'+chatNote()+'</p>'+(ai||!plusOn()?'':PLUS.active?'<span class="plus-pill on">'+esc(PT.on)+'</span>':'<button class="plus-pill press" data-act="plus">'+LOCK_SVG+esc(PT.pill)+'</button>')+'</div>'+
     U[62]+msgHtml(hello)+st.chat.map(msgHtml).join("")+'</div>'+
     U[63]+QUICK.map(function(q){return '<button type="button" class="press" data-act="quick" data-q="'+esc(q)+'">'+q+'</button>';}).join("")+'</div>'+
     U[64]+
@@ -1596,7 +1601,7 @@ function addBubble(m){
 function setBusy(b){ busy=b; var s=$("chat-send"); if(s) s.disabled=b; }
 /* once a session, after the second message, a quiet card that the AI astrologer exists */
 function maybeOffer(){
-  if(PLUS.active||PLUS.offered||ai) return;
+  if(!plusOn()||PLUS.active||PLUS.offered||ai) return;
   if(st.chat.filter(function(m){ return m.r==="user"; }).length<2) return;
   PLUS.offered=true; var lg=$("log"); if(!lg) return;
   lg.insertAdjacentHTML("beforeend",'<div class="msg offer"><span>'+esc(PT.offer)+'</span><button class="btn small press" data-act="plus">'+esc(PT.offerBtn)+'</button></div>'); lg.scrollTop=lg.scrollHeight;
@@ -1649,7 +1654,7 @@ function writeHoro(){
     },function(){ busy=false; if(hb){ hb.disabled=false; hb.textContent=U[95]; } setText("horo-note",U[96]); });
     return;
   }
-  if(!ai&&!PLUS.active){ openPlus($("horo-btn")); return; }
+  if(!ai&&!PLUS.active){ if(plusOn()) openPlus($("horo-btn")); return; }
   if(!ai||busy) return;
   var btn=$("horo-btn"), out=$("horo-text");
   busy=true; if(btn){ btn.disabled=true; btn.textContent=U[94]; }
